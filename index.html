@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Kelly Daniel" />
+    <title>Bear Ninja Hunter - Prototype</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main>
+      <!-- ===== Heading Section ===== -->
+      <h2>Bear, Ninja, Hunter</h2>
+      <p>Play against the computer!</p>
+
+      <!-- ===== Game Rules ===== -->
+      <ul>
+        <li>The Bear beats the Hunter.</li>
+        <li>The Hunter beats the Ninja.</li>
+        <li>And the Ninja beats the Bear.</li>
+      </ul>
+
+      <!-- ===== Player Choice Buttons ===== -->
+      <p>Click a button below to select your choice.</p>
+
+      <hr />
+
+      <div id="choice-buttons">
+        <button id="bearBtn">Bear</button>
+        <button id="ninjaBtn">Ninja</button>
+        <button id="hunterBtn">Hunter</button>
+      </div>
+
+      <hr />
+
+      <!-- ===== Results Display Box ===== -->
+      <div id="results-box" hidden>
+        <p id="player-choice"></p>
+        <p id="computer-choice"></p>
+        <p id="round-result"></p>
+      </div>
+
+      <!-- ===== Scoreboard ===== -->
+      <div id="scoreboard" hidden>
+        <p>Your Wins: <span id="playerWins">0</span></p>
+        <p>Computer Wins: <span id="computerWins">0</span></p>
+      </div>
+
+      <!-- ===== Play Again Button ===== -->
+      <div id="play-again" hidden>
+        <button id="playAgainBtn">Play Again?</button>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
