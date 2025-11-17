@@ -1,6 +1,5 @@
 // ==================================================
 // Bear Ninja Hunter - Revisited (CA9)
-// Phase 1: Variables + Cached DOM Elements
 // Author: Kelly Daniel
 // ==================================================
 
@@ -127,7 +126,6 @@ function playRound(playerChoice) {
 // ==================================================
 // Function: resetBoard()
 // Resets ONLY the screen so player can pick again.
-// Win totals DO NOT reset here.
 // ==================================================
 function resetBoard() {
   // Hide the results and scoreboard sections
